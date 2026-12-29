@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete Everything AI Knows About You in 2027</title>
+<meta name="description" content="Free guide. 19 steps to erase your chats, memory and training data from ChatGPT, Claude, Gemini and Copilot, checked against their official help pages.">
+<meta property="og:title" content="Delete Everything AI Knows About You in 2027">
+<meta property="og:description" content="19 steps for ChatGPT, Claude, Gemini and Copilot. Free, no sign-up.">
+<meta property="og:image" content="https://bobaaaai.github.io/forget-me/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b2a29">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 16'%3E%3Cpath d='M1 1h10v14l-5-4-5 4z' fill='%23e07a22'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/adventor-bold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Adventor;src:url(assets/adventor-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Franklin;src:url(assets/franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@property --p{syntax:"<number>";inherits:true;initial-value:0}
+:root{--ink:#211d1b;--soft:#6a625d;--rule:#e4dfda;--rust:#b4581c;--amber:#f0953a;--red:#9c2420;--desk:#1b1a19;--panel:#2b2a29;--panel2:#3a3836;--ptext:#e9e5e1;--pdim:#a8a19b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:28px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 18px/1.55 Franklin,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,.t{font-family:Adventor,"Century Gothic",sans-serif;font-weight:700;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:3px}
+.app{display:grid;grid-template-columns:330px minmax(0,1fr);min-height:100vh}
+
+/* reader panel */
+nav{position:sticky;top:0;height:100vh;background:var(--panel);color:var(--ptext);display:flex;flex-direction:column;font-size:15px}
+nav h2{font:600 15px/1 Franklin,sans-serif;padding:26px 24px 16px}
+.toc{list-style:none;margin:0;padding:0 14px 20px;overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#5b5753 transparent}
+.toc ul{list-style:none;margin:0 0 4px;padding:0 0 0 27px;position:relative}
+.toc ul:before{content:"";position:absolute;left:15px;top:0;bottom:15px;border-left:1px dotted #77716b}
+.toc a{display:flex;gap:10px;align-items:center;padding:6px 10px;text-decoration:none;border-radius:5px;line-height:1.25}
+.toc a:hover{background:var(--panel2)}
+.toc svg{width:11px;height:15px;flex:none;fill:none;stroke:var(--pdim);stroke-width:1.4}
+.toc .on>a{color:var(--amber)}.toc .on>a svg{stroke:var(--amber)}
+.toc .done>a{color:var(--pdim);text-decoration:line-through;text-decoration-color:#77716b}
+.toc .done>a svg{fill:var(--amber);stroke:var(--amber)}
+.meter{padding:18px 24px 22px;border-top:1px solid #454240}
+.meter .eleph{width:150px;margin:0 0 12px}
+.meter p{margin:0;font-variant-numeric:tabular-nums}
+.meter .bar{height:4px;background:#4a4643;border-radius:2px;margin-top:10px;overflow:hidden}
+.meter .bar i{display:block;height:100%;width:calc(var(--p)*1%);background:var(--amber)}
+.meter{--p:0;transition:--p .9s cubic-bezier(.2,.7,.2,1)}
+#menu{display:none}
+
+/* pages */
+main{padding:28px clamp(14px,4vw,64px) 80px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px;justify-items:center}
+.page{background:#fff;width:100%;max-width:880px;padding:clamp(28px,6vw,72px)}
+
+/* the elephant loses itself from the tail forward */
+.eleph{position:relative;aspect-ratio:1835/1318}
+.eleph img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.eleph img:first-child{opacity:.07;filter:grayscale(1)}
+.eleph img:last-child{-webkit-mask-image:linear-gradient(to left,transparent calc(var(--p)*1.12% - 12%),#000 calc(var(--p)*1.12%));mask-image:linear-gradient(to left,transparent calc(var(--p)*1.12% - 12%),#000 calc(var(--p)*1.12%))}
+nav .eleph img:first-child{opacity:.16;filter:grayscale(1) invert(1)}
+
+.cover{padding-bottom:clamp(20px,4vw,44px);--p:0;transition:--p .9s cubic-bezier(.2,.7,.2,1)}
+.cover .top{display:flex;justify-content:space-between;gap:16px;font:700 clamp(14px,2vw,19px)/1.2 Franklin,sans-serif;color:var(--rust);margin:0 0 clamp(26px,5vw,52px)}
+.cover .top b{color:var(--red)}
+h1{font-size:clamp(39px,8.300vw,92px);line-height:1.03;letter-spacing:-.036em}
+h1 small{font-size:.58em;letter-spacing:-.03em;white-space:nowrap}
+.cover .sub{font:650 clamp(20px,3.300vw,35px)/1.2 Franklin,sans-serif;color:var(--rust);margin:clamp(20px,3.500vw,38px) 0 clamp(24px,4vw,44px)}
+.cover .eleph{width:100%}
+
+.start h2,.chap h2,.wide h2{font-size:clamp(32px,5vw,54px);line-height:1.04;letter-spacing:-.04em}
+.start p,.lede{max-width:60ch}
+.lede{font-size:20px;color:var(--soft);margin:14px 0 0}
+fieldset{border:0;padding:0;margin:34px 0 0}
+legend{font-weight:650;padding:0;margin-bottom:12px}
+.picks{display:flex;flex-wrap:wrap;gap:10px}
+.picks input{position:absolute;opacity:0}
+.picks span{display:block;padding:11px 20px;border:2px solid var(--rule);font-weight:600;cursor:pointer;color:var(--soft)}
+.picks input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+.picks input:focus-visible+span{outline:3px solid var(--amber);outline-offset:3px}
+.tiny{font-size:15px;color:var(--soft);margin:26px 0 0}
+
+.by{margin:0 0 6px;color:var(--rust);font-weight:650}
+.steps{list-style:none;margin:40px 0 0;padding:0}
+.step{border-top:1px solid var(--rule);padding:24px 0 26px}
+.step label{display:flex;gap:18px;align-items:center;cursor:pointer}
+.step input{position:absolute;opacity:0}
+.box{width:28px;height:28px;flex:none;border:2px solid var(--ink);display:grid;place-items:center}
+.box:after{content:"";width:14px;height:7px;border:solid #fff;border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg);opacity:0}
+input:checked+.box{background:var(--rust);border-color:var(--rust)}input:checked+.box:after{opacity:1}
+input:focus-visible+.box{outline:3px solid var(--amber);outline-offset:3px}
+.t{font-size:clamp(20px,2.600vw,26px);line-height:1.15;letter-spacing:-.025em}
+input:checked~.t{color:#a49c96;text-decoration:line-through;text-decoration-thickness:2px}
+.d{padding:14px 0 0 46px}
+.d p{margin:12px 0 0;max-width:58ch}
+.path{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.path b{font-weight:600;font-size:16px;background:#f6f1ec;padding:4px 10px;line-height:1.35}
+.path i{font-style:normal;color:var(--rust)}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:16px}
+.links a{padding:6px 0}
+.go{font-weight:650;color:var(--rust)}.src{color:var(--soft)}
+aside{background:var(--ink);color:#f3eeea;padding:26px 30px;margin-top:14px}
+aside h3{color:var(--amber);font-size:20px;letter-spacing:-.02em}aside p{margin:8px 0 0;max-width:62ch}
+
+.scroll{overflow-x:auto;margin-top:34px}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:17px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:16px 20px 16px 0;border-top:1px solid var(--rule)}
+thead th{border:0;color:var(--soft);font-weight:600;font-size:15px;padding-bottom:10px}
+tbody th{font-weight:700}
+td strong{color:var(--red)}
+.rules{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:26px}
+.rules h3{font-size:22px;letter-spacing:-.025em}.rules p{margin:5px 0 0;color:var(--soft)}
+.end{display:grid;gap:22px;justify-items:start}
+.end .eleph{width:min(420px,100%);--p:0;transition:--p .9s cubic-bezier(.2,.7,.2,1)}
+.end p{margin:0;max-width:58ch}
+.btn{display:inline-block;background:var(--rust);color:#fff;font-weight:650;text-decoration:none;padding:14px 24px;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.btn:hover{background:#97470f}
+.btn[hidden]{display:none}
+.plain{background:none;border:0;padding:6px 0;font:inherit;font-size:16px;color:var(--soft);text-decoration:underline;cursor:pointer}
+footer{color:var(--pdim);max-width:880px;width:100%;font-size:15px}
+footer p{margin:0 0 8px}
+@media (max-width:980px){
+ .app{display:block}html{scroll-padding-top:74px}
+ nav{height:auto;z-index:5;flex-direction:row;flex-wrap:wrap;align-items:center}
+ nav h2{display:none}
+ #menu{display:block;order:1;background:none;border:0;color:inherit;font:600 16px Franklin,sans-serif;padding:16px 18px;cursor:pointer}
+ .meter{order:2;flex:1;border:0;padding:10px 18px 10px 0;display:grid;grid-template-columns:1fr auto;gap:0 14px;align-items:center;text-align:right}
+ .meter .eleph{width:58px;margin:0;grid-row:1/3;grid-column:2}.meter .bar{margin-top:6px}
+ .toc{order:3;flex:0 0 100%;max-height:62vh;display:none}
+ nav.open .toc{display:block}
+ main{padding-top:14px;gap:14px}.d{padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{nav,.picks,.links,.btn,.plain{display:none}.app{display:block}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="app">
+<nav aria-label="Contents">
+ <button id="menu" aria-expanded="false" aria-controls="toc">Contents</button>
+ <h2>Bookmarks</h2>
+ <ul class="toc" id="toc"><li><a href="#cover"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Cover</a></li><li><a href="#start"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Start here</a></li><li data-app="chatgpt"><a href="#chatgpt"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>01. ChatGPT</a><ul><li data-t="chatgpt-1"><a href="#chatgpt-1"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Save a copy first</a></li><li data-t="chatgpt-2"><a href="#chatgpt-2"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Delete every chat</a></li><li data-t="chatgpt-3"><a href="#chatgpt-3"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Wipe its memory</a></li><li data-t="chatgpt-4"><a href="#chatgpt-4"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Stop it training on you</a></li><li data-t="chatgpt-5"><a href="#chatgpt-5"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Go private from now on</a></li></ul></li><li data-app="claude"><a href="#claude"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>02. Claude</a><ul><li data-t="claude-1"><a href="#claude-1"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Save a copy first</a></li><li data-t="claude-2"><a href="#claude-2"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Delete every chat</a></li><li data-t="claude-3"><a href="#claude-3"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Wipe its memory</a></li><li data-t="claude-4"><a href="#claude-4"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Stop it training on you</a></li><li data-t="claude-5"><a href="#claude-5"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Go private from now on</a></li></ul></li><li data-app="gemini"><a href="#gemini"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>03. Gemini</a><ul><li data-t="gemini-1"><a href="#gemini-1"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Save a copy first</a></li><li data-t="gemini-2"><a href="#gemini-2"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Delete every chat</a></li><li data-t="gemini-3"><a href="#gemini-3"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Wipe its memory</a></li><li data-t="gemini-4"><a href="#gemini-4"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Turn off Gemini History</a></li><li data-t="gemini-5"><a href="#gemini-5"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Go private from now on</a></li></ul></li><li data-app="copilot"><a href="#copilot"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>04. Copilot</a><ul><li data-t="copilot-1"><a href="#copilot-1"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Save a copy first</a></li><li data-t="copilot-2"><a href="#copilot-2"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Delete every chat</a></li><li data-t="copilot-3"><a href="#copilot-3"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Wipe its memory</a></li><li data-t="copilot-4"><a href="#copilot-4"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>Check training switches</a></li></ul></li><li><a href="#table"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>05. What outlives “delete”</a></li><li><a href="#rules"><svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1.5h9v13L6 11l-4.500 3.500z"/></svg>06. The next secret</a></li></ul>
+ <div class="meter js-p"><div class="eleph" aria-hidden="true"><img src="assets/elephant.webp" alt=""><img src="assets/elephant.webp" alt=""></div><p id="count" role="status">0 of 19 erased</p><div class="bar"><i></i></div></div>
+</nav>
+<main>
+ <section class="page cover js-p" id="cover">
+  <p class="top"><b>forget-me</b><span>A Survival Guide to</span></p>
+  <h1>Delete Everything AI Knows About You <small>in 2027</small></h1>
+  <p class="sub">For Everyone Who Told ChatGPT Too Much</p>
+  <div class="eleph"><img src="assets/elephant.webp" alt=""><img src="assets/elephant.webp" alt="Hand-inked, orange-tinted elephant with its trunk raised" width="1500"></div>
+ </section>
+
+ <section class="page start" id="start">
+  <h2>Start here</h2>
+  <p>You told it about your marriage, your health and your boss. It kept the chats. It may also have built a separate memory of you, so there are two things to erase, not one.</p>
+  <p>This guide has 19 steps: the exact buttons in four apps, in the order that works. Tick them off as you go. The elephant remembers you, and every step erases a piece of it.</p>
+  <fieldset><legend>Which ones have you talked to?</legend><div class="picks"><label><input type="checkbox" checked data-pick="chatgpt"><span>ChatGPT</span></label><label><input type="checkbox" checked data-pick="claude"><span>Claude</span></label><label><input type="checkbox" checked data-pick="gemini"><span>Gemini</span></label><label><input type="checkbox" checked data-pick="copilot"><span>Copilot</span></label></div></fieldset>
+  <p class="tiny">Free, no sign-up. Your ticks are saved in this browser and sent nowhere. Checked against the official help pages on December 29, 2026.</p>
+ </section>
+
+ <section class="page chap" id="chatgpt" data-app="chatgpt"><header><p class="by">OpenAI</p><h2>ChatGPT</h2><p class="lede">The big one. Five steps, because no single button does the whole job.</p></header><ol class="steps"><li class="step" id="chatgpt-1"><label><input type="checkbox" data-k="chatgpt-1"><span class="box" aria-hidden="true"></span><span class="t">Save a copy first</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Data controls</b><i aria-hidden="true">›</i><b>Export</b><i aria-hidden="true">›</i><b>Confirm export</b></span><p>Do this before you delete anything. The email can take up to 7 days, and the link dies 24 hours after it arrives.</p><p class="links"><a class="go" href="https://chatgpt.com/settings/data-controls" target="_blank" rel="noopener">Open chatgpt.com</a><a class="src" href="https://help.openai.com/en/articles/7260999" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="chatgpt-2"><label><input type="checkbox" data-k="chatgpt-2"><span class="box" aria-hidden="true"></span><span class="t">Delete every chat</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Data controls</b><i aria-hidden="true">›</i><b>Delete all</b></span><p>On Android the button says “Clear chat history”. Skip “Archive all”: it only hides your chats.</p><p class="links"><a class="go" href="https://chatgpt.com/settings/data-controls" target="_blank" rel="noopener">Open chatgpt.com</a><a class="src" href="https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="chatgpt-3"><label><input type="checkbox" data-k="chatgpt-3"><span class="box" aria-hidden="true"></span><span class="t">Wipe its memory</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Personalization</b><i aria-hidden="true">›</i><b>Memory</b><i aria-hidden="true">›</i><b>•••</b><i aria-hidden="true">›</i><b>Delete and turn off memory</b></span><p>This clears what it remembers about you. It doesn’t touch your chats, so do the step above too.</p><p class="links"><a class="go" href="https://chatgpt.com/" target="_blank" rel="noopener">Open chatgpt.com</a><a class="src" href="https://help.openai.com/en/articles/8590148-memory-faq" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="chatgpt-4"><label><input type="checkbox" data-k="chatgpt-4"><span class="box" aria-hidden="true"></span><span class="t">Stop it training on you</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Data controls</b><i aria-hidden="true">›</i><b>Improve the model for everyone</b><i aria-hidden="true">›</i><b>Off</b></span><p>On by default for personal Free, Plus and Pro accounts.</p><p class="links"><a class="go" href="https://chatgpt.com/settings/data-controls" target="_blank" rel="noopener">Open chatgpt.com</a><a class="src" href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="chatgpt-5"><label><input type="checkbox" data-k="chatgpt-5"><span class="box" aria-hidden="true"></span><span class="t">Go private from now on</span></label>
+<div class="d"><span class="path"><b>New chat</b><i aria-hidden="true">›</i><b>Temporary</b></span><p>Stays out of your history, memory and training.</p><p class="links"><a class="go" href="https://chatgpt.com/" target="_blank" rel="noopener">Open chatgpt.com</a><a class="src" href="https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt" target="_blank" rel="noopener">Official page</a></p></div></li></ol>
+<aside><h3>What stays behind</h3><p>Deleted chats are scheduled to be gone for good within 30 days, with exceptions OpenAI lists on its help page. Temporary chats may also be kept for up to 30 days for safety checks.</p></aside></section><section class="page chap" id="claude" data-app="claude"><header><p class="by">Anthropic</p><h2>Claude</h2><p class="lede">There is no single “delete all” button. You tick “Select all” yourself and then delete.</p></header><ol class="steps"><li class="step" id="claude-1"><label><input type="checkbox" data-k="claude-1"><span class="box" aria-hidden="true"></span><span class="t">Save a copy first</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Privacy</b><i aria-hidden="true">›</i><b>Export data</b></span><p>Web and desktop only, the phone apps can’t do it. The emailed link expires after 24 hours.</p><p class="links"><a class="go" href="https://claude.ai/settings/data-privacy-controls" target="_blank" rel="noopener">Open claude.ai</a><a class="src" href="https://privacy.claude.com/en/articles/9450526-export-your-claude-data" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="claude-2"><label><input type="checkbox" data-k="claude-2"><span class="box" aria-hidden="true"></span><span class="t">Delete every chat</span></label>
+<div class="d"><span class="path"><b>Recents</b><i aria-hidden="true">›</i><b>Chats</b><i aria-hidden="true">›</i><b>⋮</b><i aria-hidden="true">›</i><b>Select</b><i aria-hidden="true">›</i><b>Select all</b><i aria-hidden="true">›</i><b>Delete</b></span><p>Confirm with a second Delete.</p><p class="links"><a class="go" href="https://claude.ai/recents" target="_blank" rel="noopener">Open claude.ai</a><a class="src" href="https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="claude-3"><label><input type="checkbox" data-k="claude-3"><span class="box" aria-hidden="true"></span><span class="t">Wipe its memory</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Your Claude</b><i aria-hidden="true">›</i><b>Claude’s memory</b><i aria-hidden="true">›</i><b>Generate memory from chats</b><i aria-hidden="true">›</i><b>Off</b><i aria-hidden="true">›</i><b>Reset memory</b></span><p>You’ll be offered Pause or Reset. Pick Reset: that is the permanent one.</p><p class="links"><a class="go" href="https://claude.ai/settings/personalization" target="_blank" rel="noopener">Open claude.ai</a><a class="src" href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="claude-4"><label><input type="checkbox" data-k="claude-4"><span class="box" aria-hidden="true"></span><span class="t">Stop it training on you</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Privacy</b><i aria-hidden="true">›</i><b>Help Improve our AI models</b><i aria-hidden="true">›</i><b>Off</b></span><p>Covers new chats only. Training that already started isn’t undone.</p><p class="links"><a class="go" href="https://claude.ai/settings/data-privacy-controls" target="_blank" rel="noopener">Open claude.ai</a><a class="src" href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="claude-5"><label><input type="checkbox" data-k="claude-5"><span class="box" aria-hidden="true"></span><span class="t">Go private from now on</span></label>
+<div class="d"><span class="path"><b>New chat</b><i aria-hidden="true">›</i><b>ghost icon, top right</b></span><p>It’s called Incognito. Never used for training.</p><p class="links"><a class="go" href="https://claude.ai/new" target="_blank" rel="noopener">Open claude.ai</a><a class="src" href="https://support.claude.com/en/articles/12260368-use-incognito-chats" target="_blank" rel="noopener">Official page</a></p></div></li></ol>
+<aside><h3>What stays behind</h3><p>Deleted chats leave Anthropic’s back-end systems within 30 days. Incognito chats are kept for 30 days by default. Chats you rated can be kept for up to five years.</p></aside></section><section class="page chap" id="gemini" data-app="gemini"><header><p class="by">Google</p><h2>Gemini</h2><p class="lede">Google calls the main switch “Gemini History”. It decides what is saved, and turning it off doesn’t remove what is already there.</p></header><ol class="steps"><li class="step" id="gemini-1"><label><input type="checkbox" data-k="gemini-1"><span class="box" aria-hidden="true"></span><span class="t">Save a copy first</span></label>
+<div class="d"><span class="path"><b>Google Takeout</b><i aria-hidden="true">›</i><b>Deselect all</b><i aria-hidden="true">›</i><b>My Activity</b><i aria-hidden="true">›</i><b>Gemini Apps only</b><i aria-hidden="true">›</i><b>Next step</b></span><p>The download link comes by email. Downloading doesn’t delete anything.</p><p class="links"><a class="go" href="https://takeout.google.com/" target="_blank" rel="noopener">Open takeout.google.com</a><a class="src" href="https://support.google.com/gemini/answer/13275745" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="gemini-2"><label><input type="checkbox" data-k="gemini-2"><span class="box" aria-hidden="true"></span><span class="t">Delete every chat</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Gemini History</b><i aria-hidden="true">›</i><b>Delete</b><i aria-hidden="true">›</i><b>All time</b></span><p>Data in connected Google apps isn’t touched by this.</p><p class="links"><a class="go" href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">Open myactivity.google.com</a><a class="src" href="https://support.google.com/gemini/answer/13278892" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="gemini-3"><label><input type="checkbox" data-k="gemini-3"><span class="box" aria-hidden="true"></span><span class="t">Wipe its memory</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Personal Intelligence</b><i aria-hidden="true">›</i><b>Memory summary</b><i aria-hidden="true">›</i><b>Delete</b></span><p>Then open Saved info and clear that list too.</p><p class="links"><a class="go" href="https://gemini.google.com/saved-info" target="_blank" rel="noopener">Open gemini.google.com</a><a class="src" href="https://support.google.com/gemini/answer/18617127" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="gemini-4"><label><input type="checkbox" data-k="gemini-4"><span class="box" aria-hidden="true"></span><span class="t">Turn off Gemini History</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Gemini History</b><i aria-hidden="true">›</i><b>untick “Chat content including text &amp; uploads”</b><i aria-hidden="true">›</i><b>Turn off</b></span><p>Even with it off, Google keeps new chats for around two months.</p><p class="links"><a class="go" href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">Open myactivity.google.com</a><a class="src" href="https://support.google.com/gemini/answer/13594961" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="gemini-5"><label><input type="checkbox" data-k="gemini-5"><span class="box" aria-hidden="true"></span><span class="t">Go private from now on</span></label>
+<div class="d"><span class="path"><b>Temporary chat, next to New chat</b></span><p>Personal accounts only. Also kept for around two months.</p><p class="links"><a class="go" href="https://gemini.google.com/" target="_blank" rel="noopener">Open gemini.google.com</a><a class="src" href="https://support.google.com/gemini/answer/16920332" target="_blank" rel="noopener">Official page</a></p></div></li></ol>
+<aside><h3>What stays behind</h3><p>Chats picked for human review can be kept for up to three years, even after you delete them. That is the longest tail we found.</p></aside></section><section class="page chap" id="copilot" data-app="copilot"><header><p class="by">Microsoft</p><h2>Copilot</h2><p class="lede">Most of it isn’t in the app at all. It sits in your Microsoft account, on the privacy dashboard.</p></header><ol class="steps"><li class="step" id="copilot-1"><label><input type="checkbox" data-k="copilot-1"><span class="box" aria-hidden="true"></span><span class="t">Save a copy first</span></label>
+<div class="d"><span class="path"><b>Microsoft account</b><i aria-hidden="true">›</i><b>Privacy</b><i aria-hidden="true">›</i><b>Copilot</b><i aria-hidden="true">›</i><b>Copilot app activity history</b><i aria-hidden="true">›</i><b>Export all activity history</b></span><p>You get a CSV file.</p><p class="links"><a class="go" href="https://account.microsoft.com/privacy" target="_blank" rel="noopener">Open account.microsoft.com</a><a class="src" href="https://support.microsoft.com/en-us/privacy/manage-your-copilot-activity-history-in-the-privacy-dashboard" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="copilot-2"><label><input type="checkbox" data-k="copilot-2"><span class="box" aria-hidden="true"></span><span class="t">Delete every chat</span></label>
+<div class="d"><span class="path"><b>Same page</b><i aria-hidden="true">›</i><b>Delete all activity history</b><i aria-hidden="true">›</i><b>Clear</b></span><p>Works for personal Microsoft accounts.</p><p class="links"><a class="go" href="https://account.microsoft.com/privacy" target="_blank" rel="noopener">Open account.microsoft.com</a><a class="src" href="https://support.microsoft.com/en-us/privacy/manage-your-copilot-activity-history-in-the-privacy-dashboard" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="copilot-3"><label><input type="checkbox" data-k="copilot-3"><span class="box" aria-hidden="true"></span><span class="t">Wipe its memory</span></label>
+<div class="d"><span class="path"><b>Settings</b><i aria-hidden="true">›</i><b>Personalization</b><i aria-hidden="true">›</i><b>Saved memories</b><i aria-hidden="true">›</i><b>Manage</b><i aria-hidden="true">›</i><b>Delete all memories</b></span><p>Switching the toggle off keeps the old memories. You have to delete them.</p><p class="links"><a class="go" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Open copilot.microsoft.com</a><a class="src" href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls" target="_blank" rel="noopener">Official page</a></p></div></li><li class="step" id="copilot-4"><label><input type="checkbox" data-k="copilot-4"><span class="box" aria-hidden="true"></span><span class="t">Check training switches</span></label>
+<div class="d"><span class="path"><b>Profile</b><i aria-hidden="true">›</i><b>Privacy</b><i aria-hidden="true">›</i><b>Training on conversation activity</b><i aria-hidden="true">›</i><b>Off</b></span><p>This is in the older app, along with a voice switch. In the updated app Microsoft says your chats don’t train its foundation models.</p><p class="links"><a class="go" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Open copilot.microsoft.com</a><a class="src" href="https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls" target="_blank" rel="noopener">Official page</a></p></div></li></ol>
+<aside><h3>What stays behind</h3><p>Microsoft’s help pages don’t say how long deleted chats take to disappear, and we found no private chat mode there.</p></aside></section>
+
+ <section class="page wide" id="table">
+  <h2>What outlives “delete”</h2>
+  <p class="lede">Every company keeps something for a while. These are their own numbers.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>App</th><th>After you delete</th><th>Private chats</th><th>The catch</th></tr></thead>
+   <tbody>
+    <tr><th>ChatGPT</th><td>Within 30 days</td><td>Up to 30 days</td><td>Exceptions are listed in OpenAI’s help page</td></tr>
+    <tr><th>Claude</th><td>Within 30 days</td><td>30 days by default</td><td>Rated chats: up to <strong>5 years</strong></td></tr>
+    <tr><th>Gemini</th><td>No number given</td><td>Around 2 months</td><td>Human-reviewed chats: up to <strong>3 years</strong></td></tr>
+    <tr><th>Copilot</th><td>No number given</td><td>No private mode found</td><td>History lives in your Microsoft account</td></tr>
+   </tbody></table></div>
+ </section>
+
+ <section class="page wide" id="rules">
+  <h2>Before you type the next secret</h2>
+  <ol class="rules"><li><h3>Open the private mode first.</h3><p>One tap before the message beats five menus after it.</p></li><li><h3>Leave out the names.</h3><p>“My husband” gets you the same advice as his full name and employer.</p></li><li><h3>Never paste passwords, ID numbers or card details.</h3><p>No chatbot needs them to help you.</p></li><li><h3>Keep lawsuits and divorces out of it.</h3><p>Ordinary chatbot conversations generally have <a href="https://laweconcenter.org/wp-content/uploads/2026/07/TLDR-AI-and-Privilege.pdf">no legal privilege</a>. The other side can ask for them.</p></li><li><h3>Check memory once a month.</h3><p>It fills up again while you aren’t looking.</p></li></ol>
+ </section>
+
+ <section class="page end" id="end">
+  <div class="eleph js-p" aria-hidden="true"><img src="assets/elephant.webp" alt=""><img src="assets/elephant.webp" alt=""></div>
+  <h2 id="endh" style="font-size:clamp(28px,4vw,42px);letter-spacing:-.035em">It still remembers you.</h2>
+  <p id="endp">Tick the steps above as you finish them.</p>
+  <a class="btn" id="share" hidden target="_blank" rel="noopener" href="https://x.com/intent/tweet?text=AI%20just%20forgot%20everything%20about%20me&url=https%3A%2F%2Fbobaaaai.github.io%2Fforget-me">Post that it forgot you</a>
+  <button class="plain" id="reset">Clear my ticks</button>
+ </section>
+ <footer>
+  <p>Made by <a href="https://x.com/bobaaa_ai">@bobaaa_ai</a>. Independent, not affiliated with OpenAI, Anthropic, Google or Microsoft. Menus move: if a button isn’t where we say, the official page under each step wins.</p>
+  <p>Elephant illustration made with an AI image model. It won’t remember you either.</p>
+ </footer>
+</main>
+</div>
+<script>
+(()=>{
+const $=(s,r=document)=>[...r.querySelectorAll(s)],KEY='forget-me-v1';
+let st={done:{},off:{}};try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const boxes=$('[data-k]'),picks=$('[data-pick]');
+function draw(){
+  picks.forEach(p=>{p.checked=!st.off[p.dataset.pick]});
+  $('[data-app]').forEach(n=>n.hidden=!!st.off[n.dataset.app]);
+  const live=boxes.filter(b=>!st.off[b.dataset.k.split('-')[0]]);let n=0;
+  boxes.forEach(b=>{b.checked=!!st.done[b.dataset.k];const t=document.querySelector(`[data-t="${b.dataset.k}"]`);t.classList.toggle('done',b.checked)});
+  live.forEach(b=>n+=b.checked);
+  const p=live.length?n/live.length*100:0,all=live.length>0&&n===live.length;
+  $('.js-p').forEach(x=>x.style.setProperty('--p',p));
+  document.getElementById('count').textContent=`${n} of ${live.length} erased`;
+  document.getElementById('endh').textContent=all?'It forgot you.':n?'It’s starting to forget.':'It still remembers you.';
+  document.getElementById('endp').textContent=all?'Come back in a month and check the memory pages. They fill up again.':n?`${live.length-n} steps left.`:'Tick the steps above as you finish them.';
+  document.getElementById('share').hidden=!all;
+}
+boxes.forEach(b=>b.addEventListener('change',()=>{b.checked?st.done[b.dataset.k]=1:delete st.done[b.dataset.k];save();draw()}));
+picks.forEach(p=>p.addEventListener('change',()=>{p.checked?delete st.off[p.dataset.pick]:st.off[p.dataset.pick]=1;save();draw()}));
+document.getElementById('reset').addEventListener('click',()=>{st={done:{},off:{}};save();draw()});
+const nav=document.querySelector('nav'),menu=document.getElementById('menu');
+const open=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',()=>open(!nav.classList.contains('open')));
+document.getElementById('toc').addEventListener('click',e=>{if(e.target.closest('a'))open(false)});
+const top=$('.toc>li'),io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)top.forEach(l=>l.classList.toggle('on',l.querySelector('a').hash==='#'+e.target.id))}),{rootMargin:'-20% 0px -70% 0px'});
+$('main>section[id]').forEach(s=>io.observe(s));
+draw();
+})();
+</script>
+</body>
+</html>
